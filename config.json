@@ -1,0 +1,36 @@
+{
+  "quotes": "data/synthetic_quotes.csv",
+  "spot": 100.0,
+  "rate": 0.03,
+  "maturity": 0.25,
+  "pay_strike": 100.0,
+  "trigger": 110.0,
+  "out": "results",
+  "experiments": [
+    {
+      "n_states": 101,
+      "grid_scale": 1.0,
+      "trigger_offset": 0.0
+    },
+    {
+      "n_states": 51,
+      "grid_scale": 1.0,
+      "trigger_offset": 0.0
+    },
+    {
+      "n_states": 201,
+      "grid_scale": 1.0,
+      "trigger_offset": 0.0
+    },
+    {
+      "n_states": 101,
+      "grid_scale": 1.2,
+      "trigger_offset": 0.0
+    },
+    {
+      "n_states": 101,
+      "grid_scale": 1.0,
+      "trigger_offset": 5.0
+    }
+  ]
+}

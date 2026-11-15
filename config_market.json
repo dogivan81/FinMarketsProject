@@ -1,0 +1,49 @@
+{
+  "quotes": "data/market_quotes.csv",
+  "spot": 3901.35,
+  "rate": 0.02756250178955643,
+  "maturity": 0.09863013698630137,
+  "pay_strike": 3900.0,
+  "trigger": 4000.0,
+  "out": "results_market",
+  "experiments": [
+    {
+      "n_states": 101,
+      "grid_scale": 1.0,
+      "trigger_offset": 0.0
+    },
+    {
+      "n_states": 51,
+      "grid_scale": 1.0,
+      "trigger_offset": 0.0
+    },
+    {
+      "n_states": 201,
+      "grid_scale": 1.0,
+      "trigger_offset": 0.0
+    },
+    {
+      "n_states": 101,
+      "grid_scale": 1.2,
+      "trigger_offset": 0.0
+    },
+    {
+      "n_states": 101,
+      "grid_scale": 1.0,
+      "trigger_offset": 5.0
+    },
+    {
+      "n_states": 301,
+      "grid_scale": 1.0,
+      "trigger_offset": 0.0
+    },
+    {
+      "n_states": 401,
+      "grid_scale": 1.0,
+      "trigger_offset": 0.0
+    }
+  ],
+  "bounds_experiment_indices": [
+    6
+  ]
+}
